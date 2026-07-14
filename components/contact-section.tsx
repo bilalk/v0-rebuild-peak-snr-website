@@ -16,7 +16,7 @@ export function ContactSection() {
     const body = encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
     );
-    window.open(`mailto:kbse2000@gmail.com?subject=${subject}&body=${body}`, '_self');
+    window.open(`mailto:talk@peaksnr.tech?subject=${subject}&body=${body}`, '_self');
     setSubmitted(true);
     setFormData({ name: '', email: '', message: '' });
     setTimeout(() => setSubmitted(false), 6000);
@@ -109,7 +109,7 @@ export function ContactSection() {
           <Card className="bg-background border-border p-8 md:p-12">
             <h3 className="text-2xl font-bold mb-2 text-foreground">Send us a Message</h3>
             <p className="text-sm text-muted-foreground mb-8">
-              Your message will open in your email client addressed to <span className="text-accent">kbse2000@gmail.com</span>
+              Your message will open in your email client addressed to <span className="text-accent">talk@peaksnr.tech</span>
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -136,7 +136,7 @@ export function ContactSection() {
 
               {submitted && (
                 <div className="p-3 bg-green-500/10 border border-green-500/30 rounded-lg text-green-500 text-sm">
-                  &#10003; Your email client has opened. Please hit Send to deliver your message to kbse2000@gmail.com
+                  &#10003; Your email client has opened. Please hit Send to deliver your message to talk@peaksnr.tech
                 </div>
               )}
 
